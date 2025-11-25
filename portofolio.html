@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Salsabila Siti Nur Aini</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="navbar-placeholder"></div>
+    <!-- Social Sidebar -->
+    <div class="social-sidebar">
+        <a href="https://www.instagram.com/salsabilasna_" class="social-icon" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+        <a href="https://linkedin.com/in/salsabilasitinuraini" class="social-icon" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:salsabilasitinuraini@mail.ugm.ac.id" class="social-icon"><i class="fas fa-envelope"></i></a>
+        <a href="https://wa.me/6285228658241" class="social-icon" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://github.com/salsabilasitinuraini" class="social-icon" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="portfolio-hero">
+        <div class="stars" id="stars"></div>
+        <div class="portfolio-subtitle">My Work Collection</div>
+        <h1 class="portfolio-title">GIS Projects Portfolio</h1>
+        <p class="portfolio-description">
+            Explore my collection of GIS projects ranging from spatial analysis, mapping, 
+            and user-friendly experiences using various GIS technologies.
+        </p>
+
+        <!-- Filter Buttons -->
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">
+                <i class="fas fa-th"></i> All Projects
+            </button>
+            <button class="filter-btn" data-filter="analyst">
+                <i class="fas fa-map"></i> GIS Analyst
+            </button>
+            <button class="filter-btn" data-filter="developer">
+                <i class="fas fa-laptop-code"></i> GIS Developer
+            </button>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-container">
+        <div class="portfolio-grid">
+           <!-- Project: Flood Mapping (SAR Analysis) -->
+<div class="portfolio-card" data-category="analyst"
+     style="cursor: pointer;">
+
+    <div class="card-image"
+         onclick="window.open('./image/poster.png', '_blank')">
+        <div class="card-badge">
+            <i class="fas fa-map"></i> GIS Analyst
+        </div>
+        <img src="./image/poster.png"
+             alt="Flood Mapping - Bekasi 2025">
+    </div>
+
+    <div class="card-content">
+        <h3 class="card-title">Flood Mapping – Sentinal-1 SAR</h3>
+        <p class="card-description">
+            Pemetaan genangan banjir Kabupaten Bekasi tanggal 4 Maret 2025
+            menggunakan citra Sentinel-1 SAR berbasis Google Earth Engine untuk
+            menganalisis luas terdampak dan jumlah penduduk terpapar.
+        </p>
+
+        <div class="card-features">
+            <div class="features-title">Key Features:</div>
+            <ul class="features-list">
+                <li>Sentinel-1 Change Detection (Before-After)</li>
+                <li>Masking water surface (JRC)</li>
+                <li>Flood extent & population exposure analysis (GHSL)</li>
+            </ul>
+        </div>
+
+        <div class="card-tags">
+            <span class="tag">Google Earth Engine</span>
+            <span class="tag">Sentinel-1 SAR</span>
+            <span class="tag">Spatial Analysis</span>
+        </div>
+
+        <!-- Galeri Mini (2 gambar peta) -->
+<div class="mini-images">
+    <img src="image/PETA 1.png" alt="Peta 1" onclick="window.open('image/PETA 1.png', '_blank')">
+    <img src="image/Peta 2.png" alt="Peta 2" onclick="window.open('image/Peta 2.png', '_blank')">
+</div>
+       <!-- 🔗 Links -->
+<div class="card-links" style="display:flex; gap:12px; margin-top:15px; flex-wrap:wrap;">
+    
+
+    <a href="https://code.earthengine.google.com/0809b436b9a44a75b6354a546addb8c2"
+       target="_blank"
+       title="Buka Script GEE"
+       class="gee-link-btn">
+        <i class="fas fa-code"></i>
+        Script GEE
+    </a>
+</div>
+    </div>
+</div>
+
+
+           <!-- Project: Fishing Zone Modeling -->
+<div class="portfolio-card" data-category="analyst"
+     style="cursor: pointer;">
+
+    <div class="card-image">
+        <div class="card-badge">
+            <i class="fas fa-map"></i> GIS Analyst
+        </div>
+
+        <!-- Gambar utama (SST) -->
+        <img src="image/SST.png"
+             alt="SST Agustus 2025 - Zona Ikan Pelagis"
+             onclick="window.open('image/SST.png', '_blank');">
+    </div>
+
+    <div class="card-content">
+        <h3 class="card-title">Zona Potensi Penangkapan Ikan Pelagis – WPP 715</h3>
+        <p class="card-description">
+            Pemodelan zona potensi tangkap ikan berbasis data MODIS (SST & Chlorophyll-a)
+            serta analisis spasial di ArcGIS Pro. Studi kasus: Perairan Laut Banda dan Teluk Tomini.
+        </p>
+
+        <div class="card-features">
+            <div class="features-title">Key Features:</div>
+            <ul class="features-list">
+                <li>Analisis SST & Klorofil-a MODIS</li>
+                <li>Interpolasi IDW & Reclassify</li>
+                <li>Overlay parameter oseanografi</li>
+            </ul>
+        </div>
+
+        <!-- Tags -->
+        <div class="card-tags">
+            <span class="tag">MODIS</span>
+            <span class="tag">ArcGIS Pro</span>
+            <span class="tag">SeaDAS</span>
+        </div>
+
+        <!-- Galeri Mini (3 gambar) -->
+        <div class="mini-images">
+            <img src="image/SST.png" alt="SST" onclick="window.open('image/SST.png')">
+            <img src="image/Klorofil.png" alt="Chlorophyll" onclick="window.open('image/Klorofil.png')">
+            <img src="image/Pelagis.png" alt="Fishing Zone" onclick="window.open('image/Pelagis.png')">
+        </div>
+
+        
+    </div>
+</div>
+
+
+           <!-- Project 3: Album Peta Dusun Kasuran -->
+<div class="portfolio-card" data-category="analyst">
+    <div class="card-image">
+        <div class="card-badge">
+            <i class="fas fa-map-marked-alt"></i> Pemetaan Geospasial
+        </div>
+        <!-- Video Preview -->
+       <!-- 🎥 Video Profil Dusun Kasuran (Google Drive Embed) -->
+<div class="video-wrapper" style="width:100%; height:250px; overflow:hidden; border-radius:10px;">
+    <iframe 
+        src="https://drive.google.com/file/d/1heTzvOCK5wMw0qVgzpiflfVRTll3ADs1/preview"
+        allow="autoplay" 
+        frameborder="0" 
+        style="width:100%; height:100%; object-fit:cover;">
+    </iframe>
+</div>
+
+    </div>
+    <div class="card-content">
+        <h3 class="card-title">Album Peta Dusun Kasuran</h3>
+        <p class="card-description">
+            Potret geospasial komprehensif Dusun Kasuran melalui peta tematik, citra drone UAV, 
+            dan survei lapangan. Mencakup penggunaan lahan, infrastruktur, demografi, kesehatan, 
+            ekonomi, dan indeks lingkungan (NDVI, NDMI).
+        </p>
+        <div class="card-features">
+            <div class="features-title">Fitur Utama:</div>
+            <ul class="features-list">
+                <li>16 peta tematik (penggunaan lahan, fasilitas, batas RT)</li>
+                <li>Foto udara resolusi tinggi skala 1:5000</li>
+                <li>Analisis distribusi sosial-ekonomi & kesehatan</li>
+                <li>Analisis DEM untuk penilaian risiko banjir</li>
+            </ul>
+        </div>
+        <div class="card-tags">
+            <span class="tag">Pemetaan UAV</span>
+            <span class="tag">Sentinel-2</span>
+            <span class="tag">Survei Lapangan</span>
+            <span class="tag">ArcGIS</span>
+            <span class="tag">NDVI/NDMI</span>
+        </div>
+        <!-- PDF Download Button -->
+        <a href="image/KASURAN_AlbumPeta_Revisi.pdf" 
+           class="pdf-download-btn" 
+           download
+           target="_blank">
+            <i class="fas fa-file-pdf"></i> Unduh Album Lengkap (PDF)
+            
+        </a>
+    </div>
+</div>
+
+            <!-- Project 4: Pemetaan Habitat Bentik -->
+<div class="portfolio-card" data-category="analyst">
+    <div class="card-image" onclick="window.open('image/Peta Klasifikasi Bentik.png', '_blank')" style="cursor:pointer;">
+        <div class="card-badge">
+            <i class="fas fa-water"></i> Pemetaan Pesisir & Kelautan
+        </div>
+        <img src="image/Peta Klasifikasi Bentik.png" alt="Peta Klasifikasi Habitat Bentik">
+    </div>
+    <div class="card-content">
+        <h3 class="card-title">Pemetaan Habitat Bentik Perairan Dangkal</h3>
+        <p class="card-description">
+            Klasifikasi habitat bentik di Perairan Karimunjawa menggunakan citra Sentinel-2 
+            dan algoritma Random Forest melalui Google Earth Engine. Mengidentifikasi 4 kelas 
+            habitat: lamun, alga, pasir, dan terumbu karang.
+        </p>
+        <div class="card-features">
+            <div class="features-title">Fitur Utama:</div>
+            <ul class="features-list">
+                <li>Klasifikasi otomatis dengan Random Forest</li>
+                <li>Cloud masking & komposit median</li>
+                <li>Analisis ekosistem laut dangkal skala 1:35.000</li>
+            </ul>
+        </div>
+        <div class="card-tags">
+            <span class="tag">Google Earth Engine</span>
+            <span class="tag">Sentinel-2</span>
+            <span class="tag">Random Forest</span>
+            <span class="tag">ArcGIS Pro</span>
+        </div>
+        <!-- Link ke GEE -->
+        <a href="https://code.earthengine.google.com/0809b436b9a44a75b6354a546addb8c2" 
+           class="gee-link-btn" 
+           target="_blank"
+           rel="noopener noreferrer">
+            <i class="fas fa-code"></i> Lihat Script GEE
+        </a>
+    </div>
+</div>
+           <!-- Project 5: Album Peta Banguntapan -->
+<div class="portfolio-card" data-category="analyst">
+    <div class="card-image" onclick="window.open('image/Album Peta Kapanewon Banguntapan Tahun 2023.pdf', '_blank')" style="cursor:pointer;">
+        <div class="card-badge">
+            <i class="fas fa-map-marked"></i> Album Peta Tematik
+        </div>
+         <img src="image/Kapanewon.png" " alt="Album Peta Banguntapan">
+    </div>
+    <div class="card-content">
+        <h3 class="card-title">Album Peta Kapanewon Banguntapan</h3>
+        <p class="card-description">
+            Kompilasi 15+ peta tematik Kecamatan Banguntapan mencakup aspek geografi, pemerintahan, 
+            kependudukan, sosial, keuangan, perdagangan, pariwisata, transportasi, dan komunikasi 
+            berbasis data BPS 2023.
+        </p>
+        <div class="card-features">
+            <div class="features-title">Fitur Utama:</div>
+            <ul class="features-list">
+                <li>15 peta tematik multi-sektor</li>
+                <li>Data BPS Banguntapan 2023</li>
+                <li>Analisis spasial komprehensif (8 desa)</li>
+            </ul>
+        </div>
+        <div class="card-tags">
+            <span class="tag">Pemetaan Tematik</span>
+            <span class="tag">Data BPS</span>
+            <span class="tag">ArcGIS</span>
+            <span class="tag">Spatial Analysis</span>
+        </div>
+        
+        <!-- Link Download PDF -->
+        <a href="image/Album Peta Kapanewon Banguntapan Tahun 2023.pdf" 
+           class="gee-link-btn" 
+           target="_blank"
+           download>
+            <i class="fas fa-file-pdf"></i>
+            Unduh Album Lengkap
+        </a>
+    </div>
+</div>
+
+          <!-- Project: SchoolRide WebGIS -->
+<div class="portfolio-card" data-category="developer"
+     onclick="window.open('https://salsabilasitinuraini.github.io/ResponsiPGWEB/', '_blank')"
+     style="cursor: pointer;">
+    
+    <div class="card-image">
+        <div class="card-badge">
+            <i class="fas fa-laptop-code"></i> GIS Developer
+        </div>
+        <img src="image/ride.png" alt="SchoolRide WebGIS Magelang">
+    </div>
+
+    <div class="card-content">
+        <h3 class="card-title">SchoolRide – WebGIS Transportasi Pelajar</h3>
+        <p class="card-description">
+            WebGIS interaktif yang menampilkan lokasi halte, terminal, dan fasilitas pendidikan di Kota Magelang,
+            lengkap dengan fitur radius pencarian 500m, geolocation, geocoding, dan informasi cuaca real-time.
+        </p>
+
+        <div class="card-features">
+            <div class="features-title">Key Features:</div>
+            <ul class="features-list">
+                <li>Peta interaktif berbasis Leaflet</li>
+                <li>Geolocation & pencarian lokasi terdekat</li>
+                <li>Integrasi OpenWeatherMap API</li>
+                <li>Analisis buffer 500 meter dengan Turf.js</li>
+            </ul>
+        </div>
+
+        <div class="card-tags">
+            <span class="tag">Leaflet.js</span>
+            <span class="tag">PHP</span>
+            <span class="tag">GeoJSON</span>
+            <span class="tag">OpenWeatherMap API</span>
+            <span class="tag">Bootstrap</span>
+        </div>
+
+       <!-- 🔗 GitHub Link -->
+<div class="card-links" style="display:flex; gap:12px; margin-top:15px;">
+    <a href="https://github.com/salsabilasitinuraini/ResponsiPGWEB" 
+       target="_blank"
+       title="Lihat Repository GitHub"
+       class="gee-link-btn"
+       style="background: linear-gradient(135deg, #c44569 0%, #ff6b9d 100%); box-shadow: 0 4px 15px rgba(255, 107, 157, 0.3);">
+        <i class="fab fa-github"></i>
+        GitHub Repository
+    </a>
+</div>
+    </div>
+</div>
+
+
+            <!-- Project 6: Identifikasi Kekeruhan Perairan -->
+<div class="portfolio-card" data-category="analyst">
+    <div class="card-image" onclick="window.open('image/gee.png', '_blank')" style="cursor:pointer;">
+        <div class="card-badge">
+            <i class="fas fa-water"></i> Analisis Sumber Daya Air
+        </div>
+        <img src="image/gee.png" alt="Identifikasi Kekeruhan Perairan">
+    </div>
+    <div class="card-content">
+        <h3 class="card-title">Identifikasi Kekeruhan Perairan Waduk Jatiluhur</h3>
+        <p class="card-description">
+            Analisis kekeruhan perairan Waduk Jatiluhur menggunakan citra Sentinel-2 melalui Google Earth Engine. 
+            Menerapkan 4 metode: NDWI untuk ekstraksi batas perairan, NDSSI, TSS Budiman, dan TSS Zhao untuk 
+            estimasi sedimen tersuspensi.
+        </p>
+        <div class="card-features">
+            <div class="features-title">Fitur Utama:</div>
+            <ul class="features-list">
+                <li>Ekstraksi batas perairan dengan NDWI</li>
+                <li>3 metode estimasi TSS (NDSSI, Budiman, Zhao)</li>
+                <li>Cloud masking & analisis histogram distribusi</li>
+            </ul>
+        </div>
+        <div class="card-tags">
+            <span class="tag">Google Earth Engine</span>
+            <span class="tag">Sentinel-2</span>
+            <span class="tag">NDWI</span>
+            <span class="tag">TSS</span>
+            <span class="tag">ArcGIS Pro</span>
+        </div>
+        
+        <div class="mini-images">
+            <img src="image/Peta NDWI.png" alt="Peta NDWI" onclick="window.open('image/Peta NDWI.png', '_blank')">
+            <img src="image/Peta NDSSI.png" alt="Peta NDSSI" onclick="window.open('image/Peta NDSSI.png', '_blank')">
+            <img src="image/Peta Budiman.png" alt="Peta TSS Budiman" onclick="window.open('image/Peta Budiman.png', '_blank')">
+            <img src="image/Peta Zhao.png" alt="Peta TSS Zhao" onclick="window.open('image/Peta Zhao.png', '_blank')">
+        </div>
+        <!-- 🔗 Links -->
+        <div class="card-links" style="display:flex; gap:12px; margin-top:15px; flex-wrap:wrap;">
+
+
+            <a href="https://code.earthengine.google.com/db97d26b1c9c6d0aba6ce4b8b62f6a55"
+               target="_blank"
+               title="Script GEE"
+               class="gee-link-btn"
+              
+                <i class="fas fa-code"></i>
+                Script GEE
+            </a>
+        </div>
+    </div>
+</div>
+
+            <!-- Project: Jejak Temanggung WebGIS -->
+<div class="portfolio-card" data-category="developer"
+     onclick="window.open('https://github.com/salsabilasitinuraini/Responsi-PGWL', '_blank')"
+     style="cursor: pointer;">
+
+    <div class="card-image">
+        <div class="card-badge">
+            <i class="fas fa-laptop-code"></i> GIS Developer
+        </div>
+        <img src="image/jejak.png" alt="Jejak Temanggung WebGIS">
+    </div>
+
+      <div class="card-content">
+        <h3 class="card-title">Jejak Temanggung – WebGIS Wisata Interaktif</h3>
+        <p class="card-description">
+            Platform WebGIS untuk menampilkan destinasi wisata di Kabupaten Temanggung
+            dengan fitur lokasi saya, navigasi rute, input lokasi baru, tabel data interaktif,
+            dan dashboard statistik kunjungan wisata.
+        </p>
+
+        <div class="card-features">
+            <div class="features-title">Key Features:</div>
+            <ul class="features-list">
+                <li>Peta interaktif berbasis Leaflet.js</li>
+                <li>Lokasi saya & navigasi rute</li>
+                <li>CRUD data destinasi wisata</li>
+                <li>Dashboard statistik wisata (Chart.js)</li>
+                <li>Export data (CSV / Excel)</li>
+            </ul>
+        </div>
+
+        <div class="card-tags">
+            <span class="tag">Laravel</span>
+            <span class="tag">Leaflet.js</span>
+            <span class="tag">PostgreSQL + PostGIS</span>
+            <span class="tag">GeoJSON</span>
+            <span class="tag">Chart.js</span>
+            <span class="tag">DataTables</span>
+        </div>
+
+        <!-- 🔗 GitHub Link -->
+        <div class="card-links" style="margin-top: 15px;">
+            <a href="https://github.com/salsabilasitinuraini/Responsi-PGWL" 
+              target="_blank"
+       title="Lihat Repository GitHub"
+       class="gee-link-btn"
+       style="background: linear-gradient(135deg, #c44569 0%, #ff6b9d 100%); box-shadow: 0 4px 15px rgba(255, 107, 157, 0.3);">
+        <i class="fab fa-github"></i>
+        GitHub Repository
+            </a>
+        </div>
+    </div>
+</div>
+
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Generate stars
+            const starsContainer = document.getElementById('stars');
+            if (starsContainer) {
+                for (let i = 0; i < 100; i++) {
+                    const star = document.createElement('div');
+                    star.className = 'star';
+                    star.style.left = Math.random() * 100 + '%';
+                    star.style.top = Math.random() * 100 + '%';
+                    star.style.animationDelay = Math.random() * 3 + 's';
+                    starsContainer.appendChild(star);
+                }
+            }
+
+            // Filter functionality
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const portfolioCards = document.querySelectorAll('.portfolio-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Remove active class from all buttons
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    btn.classList.add('active');
+
+                    // Get filter value
+                    const filter = btn.getAttribute('data-filter');
+
+                    // Filter cards
+                    portfolioCards.forEach(card => {
+                        if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                            card.classList.remove('hide');
+                        } else {
+                            card.classList.add('hide');
+                        }
+                    });
+                });
+            });
+
+            // Navbar placeholder
+            fetch('navbar.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('navbar-placeholder').innerHTML = data;
+                    const hamburger = document.querySelector('.hamburger');
+                    const navLinks = document.querySelector('.nav-links');
+
+                    if (hamburger && navLinks) {
+                        hamburger.addEventListener('click', () => {
+                            navLinks.classList.toggle('nav-active');
+                            hamburger.classList.toggle('toggle');
+                        });
+                    }
+                });
+
+            // Smooth scrolling for anchors
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth' });
+                    }
+                });
+            });
+
+            // Button click handlers
+            const btnLetsTalk = document.querySelector('.btn-lets-talk');
+            if (btnLetsTalk) {
+                btnLetsTalk.addEventListener('click', () => {
+                    window.location.href = 'mailto:salsabilasitinuraini@mail.ugm.ac.id';
+                });
+            }
+
+            const btnViewWorks = document.querySelector('.btn-view-works');
+            if (btnViewWorks) {
+                btnViewWorks.addEventListener('click', () => {
+                    window.location.href = "portofolio.html";
+                });
+            }
+        });
+    </script>
+</body>
+</html>
